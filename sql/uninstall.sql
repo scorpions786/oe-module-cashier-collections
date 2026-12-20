@@ -1,0 +1,4 @@
+-- Remove Cashier Collections Reconciliation module table
+-- Intentionally commented out by default to protect financial audit records during uninstall.
+-- Uncomment only if you want to permanently remove all collection records.
+-- DROP TABLE IF EXISTS `oe_cashier_collections`;
