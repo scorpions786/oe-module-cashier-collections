@@ -8,7 +8,7 @@ An OpenEMR 8.x custom module for recording end-of-day cashier drawer counts and 
 - Live `facility` and `users` selectors (no hardcoded clinic names).
 - Automatic comparison of **Actual Counted** vs **Expected Posted AR Payments** (`aa.deleted IS NULL`, split into cash, card, and other) with variance highlighting.
 - Formula-safe CSV export and print view.
-- Registers under **Reports → Financial → Daily Cashier Collections**.
+- Registers under **Reports â†’ Financial â†’ Daily Cashier Collections**.
 
 ## Security & ACLs
 - Read access & CSV export require `acct` / `rep`.
@@ -19,7 +19,7 @@ An OpenEMR 8.x custom module for recording end-of-day cashier drawer counts and 
 
 ## Installation
 1. Place this directory under `interface/modules/custom_modules/oe-module-cashier-collections`.
-2. In OpenEMR, open **Modules → Manage Modules → Unregistered**.
+2. In OpenEMR, open **Modules â†’ Manage Modules â†’ Unregistered**.
 3. Register, install, and enable **Cashier Collections Reconciliation**.
 4. Optionally configure `oe_cashier_denominations_json`, e.g.:
    ```json
@@ -32,3 +32,6 @@ An OpenEMR 8.x custom module for recording end-of-day cashier drawer counts and 
      {"key": "coins", "label": "Coins (Amount)", "value": 1}
    ]
    ```
+## Contributors
+- [scorpions786](https://github.com/scorpions786)
+- [Surdok](https://github.com/Surdok)
